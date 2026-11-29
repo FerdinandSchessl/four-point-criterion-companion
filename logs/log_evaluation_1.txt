@@ -1,0 +1,35 @@
+CHECK PASS checksum of the workbook as listed
+CHECK PASS checksum of the 80 sorption files as listed
+CHECK PASS counts of the earlier examination with the pair of triples reproduced: 191 / 39 / 0 with the hold kept, 200 / 30 / 0 with the hold removed
+CHECK PASS earlier examination: the six samples are taken among all retained samples of the record (artificial record with a tie at the first target: excluded; among the samples of the window alone: no order; the two selections differ there)
+CHECK PASS the six samples taken within the window are the six samples of the earlier examination in 460 of the 460 windows of the tensile records (hold kept and hold removed; retained samples precede the window in 424 of them)
+CHECK PASS long records, artificial record with the constant value 1e12 and the budget 1: the exchange ends with its flag set although the upper value exceeds the lower one by 1; the check of the tolerance rejects it
+EARLIER EXAMINATION with the pair of triples, sorption records: {'no concave-convex order': 50, 'within the bound, or examination not possible': 30}
+JOBS: 1074
+ARM Z1 (tensile records, hold removed, secant slope): records 230; {'excluded': 56, 'not excluded': 174}
+   factor: minimum 0.0212, median 0.2259, maximum 5.8221; above 1: 56; above 0.5: 96
+   samples per record: minimum 514, median 2183.5, maximum 4720; sequence within the budget passing the numerical one-switch test: 174
+ARM Z1s (tensile records, hold removed, steepest chord slope): records 230; {'excluded': 52, 'not excluded': 178}
+   factor: minimum 0.0199, median 0.2153, maximum 4.8547; above 1: 52; above 0.5: 95
+   samples per record: minimum 514, median 2183.5, maximum 4720; sequence within the budget passing the numerical one-switch test: 178
+ARM Z1v (tensile records, hold kept, secant slope): records 230; {'excluded': 56, 'not excluded': 173, 'numerically open': 1}
+   factor: minimum 0.0249, median 0.2366, maximum 5.8245; above 1: 56; above 0.5: 97
+   samples per record: minimum 514, median 2192, maximum 4729; sequence within the budget passing the numerical one-switch test: 173
+ARM Z2 (sorption records): records 80; {'not evaluable': 3, 'not excluded': 77}
+   factor: minimum 0.0023, median 0.0249, maximum 0.5029; above 1: 0; above 0.5: 1
+   samples per record: minimum 7999, median 60467, maximum 297779; largest difference of upper and lower value: 9.57e-05; not converged: 0
+ARM Z1+ (control, tensile records with added jump): records 230; {'excluded': 230}
+   factor: minimum 5.9737, median 6.8080, maximum 9.4274; above 1: 230; above 0.5: 230
+   samples per record: minimum 514, median 2183.5, maximum 4720; sequence within the budget passing the numerical one-switch test: 0
+   applicable (factor of the quadruple around the jump above 1): 230 of 230
+ARM Z2+ (control, sorption records with added jump): records 77; {'excluded': 77}
+   factor: minimum 4.9986, median 4.9999, maximum 5.0155; above 1: 77; above 0.5: 77
+   samples per record: minimum 7999, median 60467, maximum 297779; largest difference of upper and lower value: 8.40e-05; not converged: 0
+   applicable (factor of the quadruple around the jump above 1): 77 of 77
+CHECK PASS no computation error, no factor above 1 without a confirmed quadruple
+CHECK PASS every verdict "excluded" rests on its quadruple, every verdict "not excluded" of a tensile window on its sequence passing the numerical one-switch test and of a sorption window on the upper value of the exchange
+CHECK PASS controls: every applicable added jump is excluded, with a factor of at least (1 - 1e-9) times that of its quadruple
+CHECK PASS the critical factor is not below the score of the pair of triples on the six samples taken within the window, under the same budget, by more than 1e-9
+CHECK PASS long records: in each of the 154 computed records of the arms Z2 and Z2+ the exchange ended with the upper value not below the lower one and at most max(1e-6 * lower value, 1e-4) above it, in fewer than 60 rounds
+CHECK PASS table_evaluation_1.csv has the listed checksum
+RESULT: PASS

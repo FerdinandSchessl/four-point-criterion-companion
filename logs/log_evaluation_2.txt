@@ -1,0 +1,21 @@
+CHECK PASS checksum of the workbook as listed
+CHECK PASS table_evaluation_1.csv has the listed checksum
+CHECK PASS counts of the earlier examination with the pair of triples reproduced: 191 / 39 / 0 with the hold kept, 200 / 30 / 0 with the hold removed
+JOBS: 1380
+ARM R1 (order of the retained samples, hold kept): records 230; {'excluded': 95, 'no exclusion from the order': 135}
+   factor: minimum 0.0000, median 0.5622, maximum 9.1021; above 1: 95; above 0.5: 117; between 0.9 and 1.1: 5
+ARM R1h (order of the retained samples, hold removed): records 230; {'excluded': 94, 'no exclusion from the order': 136}
+   factor: minimum 0.0000, median 0.3645, maximum 9.1021; above 1: 94; above 0.5: 110; between 0.9 and 1.1: 5
+ARM R1+ (control, added jump): records 230; {'excluded': 230}
+   factor: minimum 7.8914, median 9.5956, maximum 12.7126; above 1: 230; above 0.5: 230; between 0.9 and 1.1: 0
+   applicable: 230 of 230
+COMPARISON: excluded from the order 95; of these excluded in evaluation 1 (arm Z1) 56; order only 39; evaluation 1 only 0; R1 equal to R1h: False (common 94)
+VERIFICATION N:Z1: records 230; largest relative deviation from the factor of evaluation 1 0.0e+00; upper side: largest relative gap 1.0e-06; sequence passing the numerical one-switch test in 230; exclusion certificates confirmed exactly 56 of 56; smallest distance of a factor from 1: 0.0069; largest number of steps of the ascent 9
+VERIFICATION N:Z1s: records 230; largest relative deviation from the factor of evaluation 1 0.0e+00; upper side: largest relative gap 1.1e-06; sequence passing the numerical one-switch test in 230; exclusion certificates confirmed exactly 52 of 52; smallest distance of a factor from 1: 0.0032; largest number of steps of the ascent 9
+VERIFICATION N:Z1v: records 230; largest relative deviation from the factor of evaluation 1 0.0e+00; upper side: largest relative gap 1.0e-06; sequence passing the numerical one-switch test in 225; exclusion certificates confirmed exactly 56 of 56; smallest distance of a factor from 1: 0.0035; largest number of steps of the ascent 11
+CHECK PASS no computation error; every exclusion from the order has an exact certificate
+CHECK PASS control: every applicable added jump is excluded, with a factor of at least (1 - 1e-12) times that of its quadruple
+CHECK PASS factors of evaluation 1 reproduced
+CHECK PASS all exclusion certificates of the arms Z1, Z1s and Z1v of evaluation 1 confirmed in exact arithmetic
+CHECK PASS table_evaluation_2.csv has the listed checksum
+RESULT: PASS

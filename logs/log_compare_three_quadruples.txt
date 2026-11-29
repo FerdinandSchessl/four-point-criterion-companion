@@ -1,0 +1,4 @@
+ordered pairs: 278916; without a forced valley among the three quadruples: 0
+demonstrated failure: pairs without a valley if the first / second / third quadruple is omitted: 11440 / 11497 / 28183
+negative control: pairs that are not ordered 444352, of these without any valley among their points: 255500
+RESULT: PASS

@@ -1,0 +1,14 @@
+PASS  V1 factor with separated samples = enumeration of all quadruples (400 small random records)  largest deviation 0.0e+00; records with a positive factor 211
+PASS  V2 window = second, direct computation on 40 artificial records; the indices point to the same values  equal 40, indices 40
+PASS  P1 fall only at discarded samples: all samples exclude (exactly), the retained samples do not  factor all 14.110, retained 0.000; discarded 59
+PASS  P2 large fall: factor with separated samples above 1, certificate exact (forces and differences of displacement)  factor 18.878, quadruple (0, 885, 900, 1499), differences 2.362/0.040/1.598 mm
+PASS  N1 45 curves of the class, perturbation up to 0.9*rho: separated factor never above order factor or 0.9  largest factor with separated samples 0.8499, largest factor from the order 0.8723
+PASS  N2 small fall (0.3 kN over 0.02 mm): factor from the order above 1, factor with separated samples not  1.468 against 0.522
+PASS  S(a) without the distance condition the separated factor equals the order factor and decides N2 differently  1.468 against 0.522
+PASS  S(b) difference 0.14 - 0.10 against the minimum distance 0.04: double precision says 'larger', exact rejects
+PASS  K1(a) concave curve with perturbation up to 0.9*rho: a concave function passes  vertices of the majorant 47
+PASS  K1(b) logistic curve with a small bound: no concave function passes, the reported triple is forced convex exactly  triple (0, 3, 529), violated positions 506
+PASS  K1(c) limiting case: chord exactly equal to the upper bound -> a concave function passes (no strict violation)
+PASS  S(c) a wrongly built test of the concave class (majorant of the upper bounds) decides differently
+PASS  S(d) indices shifted by one: the equality test (values at the indices = values of the window) responds
+RESULT: PASS

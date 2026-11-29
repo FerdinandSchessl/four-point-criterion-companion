@@ -1,0 +1,10 @@
+PASS  V1 ascent = enumeration of all quadruples = bisection (300 small random records)  largest relative deviation 0.0e+00 / 8.7e-12
+PASS  S(c) values 0, 1, 1, 2 with rho = 1: kappa* = 1/4 (twice the value is rejected)
+PASS  P  built-in step of height 0.2 with bound 0.01: excluded  kappa* = 6.248, quadruple (297, 549, 722, 766), 6 steps
+PASS  P  the same curve without the step, perturbation at most 0.3*rho: kappa* <= 0.3  kappa* = 0.295
+PASS  N  40 one-switch curves with perturbation up to 0.9*rho: never above 0.9  largest kappa* = 0.8973
+PASS  S(a) the mirrored class gives a different value at the positive control  12.006 against 6.248
+PASS  V2 the exchange method encloses the direct value and ends with its flag set and the upper value not below the lower one and within the tolerance of the method (four records of medium length)  n=5000: direct 0.795278, lower 0.795278, upper 0.795278, subset 559, rounds 5 | n=5000: direct 2.016309, lower 2.016309, upper 2.016309, subset 415, rounds 4 | n=6000: direct 8.809685, lower 8.809685, upper 8.809686, subset 440, rounds 3 | n=4000: direct 0.796398, lower 0.796398, upper 0.796398, subset 508, rounds 5
+PASS  S(b) without exchange (one round, 100 samples) the method reports no convergence  lower 1.5743, upper 2.3814
+PASS  Z  300 000 samples, perturbation up to 0.9*rho: flag set, upper value <= 0.9, not below the lower value and within the tolerance of the method  lower 0.89970, upper 0.89970, subset 2124, rounds 6, 2.2 s
+RESULT: PASS

@@ -1,0 +1,15 @@
+CHECK PASS checksum of the workbook as listed
+CHECK PASS checksum of the 80 sorption files as listed
+ARM X:Z1: polygon files 174; confirmed by this check 174; not confirmed 0
+ARM X:Z1s: polygon files 178; confirmed by this check 178; not confirmed 0
+ARM X:Z1v: polygon files 174; confirmed by this check 174; not confirmed 0
+ARM X:Z2: polygon files 77; confirmed by this check 77; not confirmed 0
+CONTROL (altered polygons): failed 8 of 8
+CONTROL (altered switch position or switch value): failed 4 of 4
+CHECK PASS every stored polygon is confirmed
+CHECK PASS every altered polygon fails
+CHECK PASS every copy with an altered switch position or switch value fails
+CHECK PASS no two polygon files carry the same arm and record; every file name is that of its arm and record
+CHECK PASS every polygon file was checked
+CHECK PASS the polygon files are those of the 603 lines of table_evaluation_3.csv that report an exactly verified polygon
+RESULT: PASS

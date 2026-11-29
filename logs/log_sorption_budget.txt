@@ -1,0 +1,46 @@
+CHECK PASS checksum of the 35 files of the stability study as listed
+run                    samples  target     range_mg   half_mg  windows
+Lab10run1.csv             3001   49.78     0.064500  0.000050  1561
+Lab11run1.csv             9001   51.84     0.002800  0.000050  4681
+Lab12run1.csv             2891   50.00     0.045472  0.000000  1503
+Lab12run2.csv             3000   49.99     0.024318  0.000000  1560
+Lab13run1.csv             8876   49.70     0.006500  0.000050  4615
+Lab13run2.csv             8876   49.41     0.006600  0.000050  4615
+Lab14run1.csv             3003   50.00     0.006400  0.000050  1561
+Lab15run1.csv            90006   50.00     0.006100  0.000050  46805
+Lab16run1.csv             2959   49.92     0.019900  0.000050  1538
+Lab16run2.csv             2960   50.07     0.005800  0.000050  1539
+Lab17run1.csv             8964   50.25     0.008400  0.000050  4661
+Lab18run1.csv           360000   50.00     0.006690  0.000005  187201
+Lab19run1.csv            89727   51.07     0.104400  0.000050  36416
+Lab19run2.csv             8998   50.06     0.007000  0.000050  4679
+Lab1run1.csv             17999   50.00     0.000990  0.000005  9359
+Lab20run1.csv            29582   50.40     0.138400  0.000050  14558
+Lab20run2.csv                0     nan         none       nan  too few samples
+Lab21run1.csv            18000   49.03     0.012600  0.000050  9360
+Lab22run1.csv            18001   52.73     0.023000  0.000500  9361
+Lab22run2.csv            18001   52.68     0.009000  0.000500  9360
+Lab23run1.csv             7697   50.95     0.017000  0.000500  3390
+Lab24run1.csv             2959   48.57     0.020600  0.000050  1538
+Lab25run1.csv           161594   44.19         none  0.000500  no counted window
+Lab25run2.csv             8991   49.02         none  0.000500  no counted window
+Lab2run1.csv             18000   50.00     0.001570  0.000005  9360
+Lab3run1.csv                 0     nan         none       nan  too few samples
+Lab4run1.csv            180003   50.00     0.009600  0.000050  93601
+Lab4run2.csv              6003   50.00     0.001800  0.000050  3122
+Lab5run1.csv              3001   50.00     0.001200  0.000005  1560
+Lab6run1.csv              3003   50.00     0.109800  0.000050  1562
+Lab6run2.csv              3002   50.00     0.002500  0.000050  1561
+Lab7run1.csv             17999   50.66     0.004020  0.000005  9359
+Lab8run1.csv             30002   50.81     0.002300  0.000050  15601
+Lab9run1.csv              3061   50.00     0.006200  0.000050  1561
+Lab9run2.csv              3002   50.00     0.002300  0.000050  1561
+
+RUNS WITH A RANGE: 31 of 35
+BUDGET (largest range): 0.138400 mg
+median: 0.006690 mg; 90th percentile: 0.064500 mg
+NOTE: Lab19run1.csv range 0.104400 mg > 10 times the median (it stays in the maximum)
+NOTE: Lab20run1.csv range 0.138400 mg > 10 times the median (it stays in the maximum)
+NOTE: Lab6run1.csv range 0.109800 mg > 10 times the median (it stays in the maximum)
+CHECK PASS the budget is 0.1384 mg, the value used in the evaluations
+RESULT: PASS

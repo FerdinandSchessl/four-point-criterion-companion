@@ -1,0 +1,8 @@
+PASS  (1) tube test = linear program on random tubes (534 with a function, 950 without)  deviations 0
+PASS  (2) one-switch sequence: within the tube and one-switch, up to the tolerances stated in the program, in all retained cases with a function  deviations 0
+PASS  (3) certificate: without a function at most six points with an admissible pair (largest number 4)  deviations 0
+PASS  (4) budget factor with bound 1 = distance by linear program (200 cases)  largest deviation 4.45e-12
+PASS  (5) positive control: a curve with two steps and bound 0.01 is excluded  budget factor 12.88
+PASS  (5) negative control: an S-shaped curve with perturbations within the bound is never excluded in 200 cases
+PASS  (5) demonstrated failure: the test for the mirrored class excludes the same 200 curves  200
+RESULT: PASS

@@ -1,0 +1,8 @@
+PASS  V  factor from the order = enumeration of all quadruples (400 small random records)  largest deviation 0.0e+00
+PASS  P  rising curve with a fall of six bounds: factor above 1, certificate confirmed exactly  factor 2.822, quadruple (2, 449, 451, 897)
+PASS  N  third test curve: continuous, slopes first increasing then decreasing, course falling-rising-falling
+PASS  N  60 curves of the class (also falling-rising-falling) with perturbation up to 0.9*rho: factor never above 0.9  largest factor 0.8854
+PASS  S(a) the mirrored record gives a different factor  2.871 against 0.000
+PASS  S(b) fall 1.0 - 0.7 against the sum of bounds 0.3: double precision says 'larger', exact arithmetic rejects
+PASS  S(c) kappa_ord <= kappa* on 300 random records; in some kappa* is strictly larger  strictly larger in 290
+RESULT: PASS

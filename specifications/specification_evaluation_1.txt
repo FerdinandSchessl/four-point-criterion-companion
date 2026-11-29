@@ -1,0 +1,112 @@
+SPECIFICATION OF EVALUATION 1: FOUR-POINT CRITERION ON ALL SAMPLES OF THE WINDOW
+English rendering of the rules that were written down before the evaluation was run
+
+Article: A four-point criterion for convex-concave curves through data with error bounds
+
+The specification was written in German before the run. Its file has the SHA-256 checksum
+a232026935dd82fa6a08488d38d5e6d47bf42402d341dfa97a8dc390c835741f.
+This checksum is the first entry of a checksum list, which also names the programs and the input files as they
+were before the run. The list has the SHA-256 checksum
+e5f9682a80d49f89199f386bd82b6f4cebe67ad63448a304f828853088cdb128.
+It was sealed at 2026-11-16T04:03:32Z (clock of the computer) and time-stamped by an external service; the proof of the
+time stamp is the file timestamp_evaluation_1.ots in this folder. The specification and the checksum list are
+available from the author on request. What follows renders the rules of the specification: status, question,
+quantities, records, verdicts, controls, validity gates, the expectations written down beforehand, and limits.
+Names of arms (Z1, R1, ...) and of verdicts are those used in the result tables.
+
+1. Status
+
+Secondary analysis after contact with results. Known beforehand were the results of the earlier examination of the
+same records with a pair of triples on six samples: tensile records 191 / 39 / 0 (no exclusion indicated / undecided /
+excluded), with the hold removed 200 / 30 / 0; sorption records 50 / 30 / 0. No evaluation over all samples had been
+computed on any of these records before the seal. Run before the seal: the control computation on artificial records
+and dry runs of the whole chain in which the measured values of every window were replaced by an artificial curve.
+
+2. Question
+
+Does a record exclude the class "first convex, then concave" under the fixed error bounds when all samples of the
+window are used, and how does the verdict relate to the test with six samples on the same records?
+
+3. Quantities
+
+Values s_i at points t_1 < ... < t_n, error bound rho_i > 0 for every value. For a < b < c:
+D_(a,b,c)(s) = lambda s_a + (1 - lambda) s_c - s_b with lambda = (t_c - t_b)/(t_c - t_a);
+r_(a,b,c) = lambda rho_a + rho_b + (1 - lambda) rho_c.
+A quadruple i < j < k < l is a forced valley at factor kappa if -D_(i,j,k)(s) > kappa r_(i,j,k) and
+D_(j,k,l)(s) > kappa r_(j,k,l). The factor of a quadruple is min(-D_(i,j,k)/r_(i,j,k), D_(j,k,l)/r_(j,k,l)); kappa* is
+the largest factor over all quadruples (0 if none is positive). A curve of the class passes through the tube
+s +- kappa rho exactly when kappa >= kappa*. At the fixed bounds (kappa = 1) the class is excluded exactly when
+kappa* > 1.
+
+4. Records, windows, error bounds (taken unchanged from the earlier examination)
+
+Tensile records: 230 records, the population of the earlier examination. Window: displacement axis made monotone
+(first passage of each displacement value), from the first sample with at least 2 percent of the maximum force to the
+sample of maximum force; at least 100 samples. Error bound of a value:
+rho_i = 0.01 max(|F_i|, 0.2 F_max) + 0.02 mm x slope + half the last decimal place of the force values.
+- Arm Z1 (decisive): hold removed by rule H (stated in the specification of evaluation 4); slope = secant of the window.
+- Arm Z1s (sensitivity): as Z1, but slope = largest chord slope between window samples whose distance is at least one
+  twelfth of the window length (each sample with its nearest such partner), at least the secant. Reason: the secant is
+  not a bound on the local slope.
+- Arm Z1v (comparison): hold not removed, bounds as in Z1. It shows what the hold does; no verdict about the material.
+
+Sorption records: 80 runs. Window: from the first sample at which the humidity has reached its target minus 1 to the
+last sample within +-2 of the target (target = median humidity of the second half of the run), determined from time,
+humidity and temperature alone. Validity: humidity within +-2 and temperature within 25 +- 1.5, each in at least 95
+percent of the samples of the window. Deviation from the earlier examination, fixed here: validity is checked over the
+whole window (there: over the span of its six samples), because all samples of the window are now used. Equal time
+stamps: the first value is kept, and the number of removed samples is reported. Error bound: rho = 0.1384 mg + half the
+last decimal place of the mass values, the same for all samples.
+- Arm Z2 (decisive).
+
+5. Computation and verdicts
+
+- Tensile records: kappa* over all samples of the window at once.
+- Sorption records (up to about 300 000 samples): two-sided bounds. Below: kappa* of a subset (every valley of a
+  subset is a valley of the whole record). Above: the largest value |h(t_i) - s_i|/rho_i over ALL samples for an
+  explicitly constructed curve h of the class. Exchange of the samples with the largest excess until the two bounds
+  differ by at most 10^-6 relative or 10^-4 absolute (at most 60 rounds).
+- Verdict for a record:
+  EXCLUDED if the lower bound exceeds 1 AND the reported quadruple has a factor above 1 in a direct recomputation
+  (certificate: four samples);
+  NOT EXCLUDED if a curve of the class lies within the bounds at all samples (certificate: the curve, checked at all
+  samples);
+  NUMERICALLY OPEN if neither certificate is available;
+  NOT EVALUABLE if the window rule or the validity rule is violated.
+- For every record kappa* is reported as well (for sorption both bounds).
+
+6. Controls before the run (artificial records)
+
+Positive control (a built-in step is excluded), negative control (perturbation up to 0.9 rho: kappa* never above
+0.9), demonstrated failure (the mirrored class gives a different verdict; without exchange no report of convergence; a
+wrong comparison value is rejected), comparison of the two ways of computing, timing.
+
+7. Gates in the run (each must pass, otherwise the run is INVALID and no result is stated)
+
+- T0 The checksums of all inputs agree.
+- T1 Anchor: the counts of the test with six samples are reproduced in the same pass (191 / 39 / 0 without, 200 / 30
+  / 0 with rule H).
+- T2 Anchor: the sorption windows agree with the stored table of the earlier examination.
+- T3 No computational exception, no missing certificate.
+- T4 Every verdict carries its checked certificate.
+- T5 Positive control on the records (arms Z1+, Z2+): from the middle of the window on, a downward jump of ten times
+  the largest error bound is planted into every evaluable record. The control is applicable if the intended quadruple
+  around the jump has a factor above 1; every applicable record must be EXCLUDED, with a factor of at least that of
+  the intended quadruple.
+- T6 Consistency: in every tensile record kappa* of all samples is at least the factor of the pair of triples on the
+  six samples of the earlier examination.
+
+8. What is reported and what is not claimed
+
+Reported for every arm: the count of the verdicts; smallest, middle and largest value of kappa*; the number of records
+with kappa* above 0.5; the comparison with the test with six samples on the same records; and every deviation from
+this specification. Not claimed: that a non-exclusion confirms the class; that an exclusion says anything about the
+cause; that the error bounds are more than the assumptions of the accuracy classes behind the budgets (an exclusion
+holds under the condition that the bounds hold for every value). Arm Z1s is a sensitivity computation, arm Z1v a
+comparison; decisive are Z1 and Z2. No exclusion at all is an admissible result and is reported as a statement about
+the resolution at these bounds.
+
+9. Changes after the seal
+
+Every change of programs or rules after the seal is a dated revision of the specification with its reason; the run
+under the old version is kept. Logs are not overwritten (one output folder per run).

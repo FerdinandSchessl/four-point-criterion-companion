@@ -1,0 +1,33 @@
+264	rejected in the visual strength grading
+269	rejected in the visual strength grading
+270	rejected in the visual strength grading
+267	rejected in the visual strength grading
+138	no entry in the master sheet
+137	no entry in the master sheet
+74	rejected in the visual strength grading
+42	rejected in the visual strength grading
+130	rejected in the visual strength grading
+93	rejected in the visual strength grading
+219	rejected in the visual strength grading
+196	rejected in the visual strength grading
+179	rejected in the visual strength grading
+182	rejected in the visual strength grading
+224	rejected in the visual strength grading
+221	rejected in the visual strength grading
+305	rejected in the visual strength grading
+118	rejected in the visual strength grading
+477	set aside by a preceding curve-fit analysis
+401	rejected in the visual strength grading
+471	rejected in the visual strength grading
+287	rejected in the visual strength grading
+298	no entry in the master sheet
+295	rejected in the visual strength grading
+504	rejected in the visual strength grading
+491	set aside by a preceding curve-fit analysis
+462	rejected in the visual strength grading
+550	no entry in the master sheet
+555	no entry in the master sheet
+518	rejected in the visual strength grading
+418	rejected in the visual strength grading
+59	no entry in the master sheet
+425	set aside by a preceding curve-fit analysis

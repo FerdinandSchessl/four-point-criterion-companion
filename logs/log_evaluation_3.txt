@@ -1,0 +1,15 @@
+CHECK PASS checksum of the workbook as listed
+CHECK PASS checksum of the 80 sorption files as listed
+CHECK PASS table_evaluation_1.csv has the listed checksum
+CHECK PASS table_evaluation_2.csv has the listed checksum
+CHECK PASS counts of the earlier examination with the pair of triples reproduced: 191 / 39 / 0 with the hold kept, 200 / 30 / 0 with the hold removed
+JOBS: pair of triples 230, polygons for tensile records 526, polygons for sorption records 77
+ARM S6F (pair of triples, force budget, hold kept): records 230 ; {'no exclusion': 230}
+   score K_6: minimum -4.0094, median -0.0442, maximum 0.2340; positive: 39; above 1: 0; above 0.5: 0
+ARM X:Z1 (exact polygons for the records selected from evaluation 1): records 174; {'polygon verified exactly': 174} ; without verified polygon: [] ; largest number of rounds 1 ; largest subset 4059
+ARM X:Z1s (exact polygons for the records selected from evaluation 1): records 178; {'polygon verified exactly': 178} ; without verified polygon: [] ; largest number of rounds 1 ; largest subset 4229
+ARM X:Z1v (exact polygons for the records selected from evaluation 1): records 174; {'polygon verified exactly': 174} ; without verified polygon: [] ; largest number of rounds 1 ; largest subset 4069
+ARM X:Z2 (exact polygons for the records selected from evaluation 1): records 77; {'polygon verified exactly': 77} ; without verified polygon: [] ; largest number of rounds 2 ; largest subset 1800
+CHECK PASS no computation error
+CHECK PASS table_evaluation_3.csv has the listed checksum
+RESULT: PASS

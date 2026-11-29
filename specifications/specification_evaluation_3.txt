@@ -1,0 +1,62 @@
+SPECIFICATION OF EVALUATION 3: PAIR OF TRIPLES UNDER THE FORCE BUDGET; EXACT WITNESSES
+English rendering of the rules that were written down before the evaluation was run
+
+Article: A four-point criterion for convex-concave curves through data with error bounds
+
+The specification was written in German before the run. Its file has the SHA-256 checksum
+106fc2758f90fd7fa4b6dab02b818b8360fad0ef5a04ddb27f98b3b3c352b514.
+This checksum is the first entry of a checksum list, which also names the programs and the input files as they
+were before the run. The list has the SHA-256 checksum
+2a9cc3d3492d4872e64fcca44c0e22194d0c780da8984ceb6e165917b6cc3fa3.
+It was sealed at 2026-11-16T05:22:34Z (clock of the computer) and time-stamped by an external service; the proof of the
+time stamp is the file timestamp_evaluation_3.ots in this folder. The specification and the checksum list are
+available from the author on request. What follows renders the rules of the specification: status, question,
+quantities, records, verdicts, controls, validity gates, the expectations written down beforehand, and limits.
+Names of arms (Z1, R1, ...) and of verdicts are those used in the result tables.
+
+1. Status
+
+Two gaps of the first two evaluations are closed here: (a) the comparison "six samples named in advance against all
+samples" had mixed the number of samples, the error budget and the treatment of the hold; (b) non-exclusions had been
+checked with a floating-point tolerance only. This is a secondary analysis AFTER knowledge of all results of the first
+two evaluations (56 and 95 exclusions of the tensile records, no exclusion of the sorption records; the test with six
+samples under the old budget without exclusion, largest factor of the pair 0.09). The quantity fixed in Section 2 had
+not been computed on any record before the seal. Run before the seal: a control computation on artificial records and
+a dry run with artificial values.
+Expectation written down beforehand (without influence): no exclusion by the six samples under the smaller budget
+either.
+
+2. Part N1: six samples named in advance under the force budget alone
+
+The same 230 tensile records, the same list of samples as in the second evaluation, arm R1 (window as before, hold not
+removed), the same force budget rho_i = 0.01 max(|F_i|, 0.2 F_max) + half the last decimal place. Samples as in the
+earlier examination: the samples of the window whose recorded displacement is nearest to the target positions 20
+percent and 80 percent of the window, each with +- one twelfth of the window length. Factor of the pair of triples:
+min(-D_1/r_1, D_2/r_2) with r = lambda rho_a + rho_b + (1 - lambda) rho_c. Verdict EXCLUDED if the factor exceeds 1 and
+both inequalities hold in exact rational arithmetic; otherwise NO EXCLUSION. Reported: the count; smallest, median and
+largest value of the factor; the number of records with a positive factor. This test uses the displacement values (as
+the original test with six samples did); the comparison with arm R1 keeps the list of samples and the budget fixed.
+
+3. Part N2: exact witnesses for the non-exclusions of the first evaluation (no new quantity)
+
+For every record of the three tensile arms of the first evaluation that is not excluded, and for each of the 77
+sorption records that are not excluded, a curve of the class is sought that lies exactly within the bounds at ALL
+samples of the window: switch point and value there from the floating-point computation; on the left the lower convex
+hull of the upper bound points, on the right the upper concave hull of the lower bound points, in rational arithmetic;
+the polygon through the vertices of the hulls is exactly convex up to the switch point and concave after it; it is
+checked exactly that it lies between the lower and the upper bound at every sample. The hulls are built with narrowed
+bounds (tensile records: factor midway between kappa* and 1, then three quarters, then 1; sorption records: factor
+0.9 on a subset with exchange of the samples that deviate most, at most 40 rounds); the verification holds for the
+full bounds. Verdict for a record: EXACT WITNESS or NO EXACT WITNESS (then the numerical confirmation of the first
+evaluation stands). Reported: the counts and the identifiers of the records without an exact witness.
+
+4. Gates
+
+H0 The checksums of the inputs agree, the seals of the first two evaluations are unchanged. H1 The counts of the test
+with six samples under the old budget are reproduced (191 / 39 / 0 and 200 / 30 / 0). H2 No computational exception.
+
+5. Limits
+
+Not claimed: that the test with six samples is weaker or stronger in general than the certificate from the order (it
+uses other assumptions); that an exact witness confirms the class (it only shows that the record does not exclude it
+under the bounds). Changes after the seal are dated revisions.

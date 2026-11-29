@@ -1,0 +1,67 @@
+CHECK PASS checksum of the workbook as listed
+CHECK PASS checksum of the 80 sorption files as listed
+CHECK PASS table_evaluation_1.csv has the listed checksum
+CHECK PASS table_evaluation_2.csv has the listed checksum
+CHECK PASS table_evaluation_3.csv has the listed checksum
+CHECK PASS counts of the earlier examination with the pair of triples reproduced: 191 / 39 / 0 with the hold kept, 200 / 30 / 0 with the hold removed
+CHECK PASS the 460 windows formed equal those of a second, direct computation; the indices of the windows point to the values of the windows; the forces of the variants with the hold removed, with and without shifted displacements, are equal
+JOBS: 2382
+ARM R1 (order, retained samples, hold kept (repetition of evaluation 2)): records 230; {'excluded': 95, 'no exclusion': 135}
+   factor: minimum 0.0000, median 0.5622, maximum 9.1021; above 1: 95; above 2: 52; between 0.9 and 1.1: 5
+ARM R1h (order, retained samples, hold removed (repetition)): records 230; {'excluded': 94, 'no exclusion': 136}
+   factor: minimum 0.0000, median 0.3645, maximum 9.1021; above 1: 94; above 2: 52; between 0.9 and 1.1: 5
+ARM U1 (order, ALL samples of the window, hold kept): records 230; {'excluded': 95, 'no exclusion': 135}
+   factor: minimum 0.0045, median 0.5720, maximum 9.1021; above 1: 95; above 2: 52; between 0.9 and 1.1: 6
+ARM U1h (order, ALL samples of the window, hold removed): records 230; {'excluded': 94, 'no exclusion': 136}
+   factor: minimum 0.0000, median 0.3645, maximum 9.1021; above 1: 94; above 2: 52; between 0.9 and 1.1: 5
+ARM T1 (order with separated samples (difference of displacement above 0.04 mm), hold kept): records 230; {'excluded': 65, 'no exclusion': 165}
+   factor: minimum 0.0000, median 0.0000, maximum 8.8422; above 1: 65; above 2: 39; between 0.9 and 1.1: 8
+ARM T1h (order with separated samples, hold removed): records 230; {'excluded': 65, 'no exclusion': 165}
+   factor: minimum 0.0000, median 0.0000, maximum 8.8422; above 1: 65; above 2: 39; between 0.9 and 1.1: 8
+ARM E1 (order under the budget with displacement term, hold removed (samples of arm Z1)): records 230; {'excluded': 52, 'no exclusion': 178}
+   factor: minimum 0.0000, median 0.1697, maximum 5.8135; above 1: 52; above 2: 20; between 0.9 and 1.1: 13
+ARM E1v (order under the budget with displacement term, hold kept (samples of arm Z1v)): records 230; {'excluded': 52, 'no exclusion': 178}
+   factor: minimum 0.0000, median 0.1984, maximum 5.8159; above 1: 52; above 2: 20; between 0.9 and 1.1: 13
+ARM S6F (pair of triples, force budget, hold kept (repetition of evaluation 3)): records 230; {'no exclusion': 230}
+   factor: minimum -4.0094, median -0.0442, maximum 0.2340; above 1: 0; above 2: 0; between 0.9 and 1.1: 0
+   positive: 39; above 0.5: 0
+ARM S6Fh (pair of triples, force budget, hold removed): records 230; {'no exclusion': 230}
+   factor: minimum -4.0211, median -0.0461, maximum 0.1926; above 1: 0; above 2: 0; between 0.9 and 1.1: 0
+   positive: 30; above 0.5: 0
+ARM U1h+ (control, all samples, added jump): records 230; {'excluded': 230}
+   factor: minimum 7.7170, median 9.6286, maximum 12.9142; above 1: 230; above 2: 230; between 0.9 and 1.1: 0
+   applicable (factor of the quadruple around the jump above 1): 230 of 230
+ARM T1h+ (control, separated samples, added jump): records 230; {'excluded': 230}
+   factor: minimum 6.2182, median 8.0915, maximum 12.9142; above 1: 230; above 2: 230; between 0.9 and 1.1: 0
+   applicable (factor of the quadruple around the jump above 1): 230 of 230
+COMPARISON, hold kept: retained samples 95; all samples 95 (of these among the retained 95, additional 0, missing 0); separated samples 65 (of these among the retained 65, outside 0)
+   samples in the window: minimum 517, median 2227.5, maximum 4750; discarded by the selection: minimum 3, median 27, maximum 117; retained share: minimum 0.9349, median 0.9878, maximum 0.9961; records without a discarded sample: 0
+COMPARISON, hold removed: retained samples 94; all samples 94 (of these among the retained 94, additional 0, missing 0); separated samples 65 (of these among the retained 65, outside 0)
+   samples in the window: minimum 517, median 2184.5, maximum 4721; discarded by the selection: minimum 1, median 1, maximum 4; retained share: minimum 0.9942, median 0.9995, maximum 0.9998; records without a discarded sample: 0
+COMPARISON hold removed against hold kept: all samples, common 94, only with the hold kept ['556'] (number 1), only with the hold removed 0; separated samples, common 65, only with the hold kept [], only with the hold removed []
+BUDGET WITH DISPLACEMENT TERM: excluded in evaluation 1: 56 (arm Z1) and 56 (arm Z1v); of these from the order under the same budget: 52 and 52; exclusions from the order outside: 0 and 0
+DIFFERENCES OF DISPLACEMENT in the 95 certificates of evaluation 2 (arm R1), mm: i to j minimum 0.8302, median 2.2667; j to k minimum 0.00108, median 0.00366, maximum 0.0735; k to l minimum 0.1016, median 0.5545; j to k above 0.04 mm: 2; all three above 0.04 mm: 2
+FOLLOW-UP arm Z1v, record 114: verdict in evaluation 1 not excluded; sequence in evaluation 2 False; factor 0.141484; smallest enlargement with a sequence in double precision 1e-05; with an exactly verified polygon 1e-06; smallest step of displacement 1.192e-07 mm; steps below 1e-6 mm: 1; samples 2224
+FOLLOW-UP arm Z1v, record 125: verdict in evaluation 1 numerically open; sequence in evaluation 2 False; factor 0.693228; smallest enlargement with a sequence in double precision 0.0001; with an exactly verified polygon 1e-06; smallest step of displacement 1.192e-07 mm; steps below 1e-6 mm: 1; samples 1311
+FOLLOW-UP arm Z1v, record 128: verdict in evaluation 1 not excluded; sequence in evaluation 2 False; factor 0.127152; smallest enlargement with a sequence in double precision 1e-05; with an exactly verified polygon 1e-06; smallest step of displacement 5.960e-08 mm; steps below 1e-6 mm: 1; samples 3015
+FOLLOW-UP arm Z1v, record 356: verdict in evaluation 1 not excluded; sequence in evaluation 2 False; factor 0.110189; smallest enlargement with a sequence in double precision 1e-05; with an exactly verified polygon 1e-06; smallest step of displacement 5.960e-08 mm; steps below 1e-6 mm: 1; samples 2336
+FOLLOW-UP arm Z1v, record 444: verdict in evaluation 1 not excluded; sequence in evaluation 2 False; factor 0.077720; smallest enlargement with a sequence in double precision 1e-05; with an exactly verified polygon 1e-06; smallest step of displacement 5.960e-08 mm; steps below 1e-6 mm: 3; samples 1878
+SORPTION: records 77; duration of the window in hours: minimum 133.3, median 168.0, maximum 240.0; above 48 hours: 77; median sampling step per record in minutes: minimum 0.030, median 0.167, maximum 1.010
+   a concave function passes under the budget: 77 of 77; under half the envelope: 76
+   switch sample of the polygons of evaluation 3: the first sample (polygon concave throughout) 76; an interior sample 1; the last sample 0; no file 0
+   HALF OF THE ENVELOPE (0.0692 mg plus half the last decimal place): {'excluded': 1, 'not excluded': 76} ; evidence: {'concave majorant (exact)': 76, 'quadruple of evaluation 1 (exact)': 1}
+   converted factor: minimum 0.0047, median 0.0497, maximum 1.0055; above 1: 1; between 0.9 and 1.1: 1
+   largest: LabS_95_1.csv converted factor 1.005487, verdict excluded, evidence quadruple of evaluation 1 (exact), duration 167.9 h
+   largest: LabB_70_3.csv converted factor 0.881588, verdict not excluded, evidence concave majorant (exact), duration 167.8 h
+   largest: LabM_90_1.csv converted factor 0.351912, verdict not excluded, evidence concave majorant (exact), duration 168.0 h
+CHECK PASS no computation error
+CHECK PASS the factor on all samples is at least (1 - 1e-12) times the factor on the retained samples
+CHECK PASS the factor with separated samples is at most (1 + 1e-12) times the factor from the order, plus 1e-15
+CHECK PASS controls: every applicable added jump is excluded, with a factor of at least (1 - 1e-12) times that of its quadruple
+REPRODUCTION: largest relative deviation from evaluation 2 0.0e+00; largest deviation of the score of the pair of triples from evaluation 3 0.0e+00
+CHECK PASS the windows have the numbers of retained samples of evaluation 2
+CHECK PASS factors and exclusions of evaluation 2 and scores of evaluation 3 reproduced
+CHECK PASS the factor from the order under the budget with displacement term is at most (1 + 1e-9) times the four-point factor of evaluation 1, plus 1e-12
+CHECK PASS sorption windows as in evaluation 1 (number of samples); every negative result for the concave class has an exactly verified triple
+CHECK PASS table_evaluation_4.csv has the listed checksum
+RESULT: PASS

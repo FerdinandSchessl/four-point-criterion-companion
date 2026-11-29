@@ -1,0 +1,5 @@
+PASS  decision by three running extrema = enumeration (4000 small random tubes)  deviations 0; with a certificate 706
+PASS  demonstrated failure: the deliberately altered version deviates from the enumeration  in 811 cases
+PASS  certificate in the tube s +- kappa*rho exactly for kappa < kappa_ord (400 records, four factors each)  deviations 0
+PASS  examples: 0, 1, 0, 1 with bound 1/4 has a certificate; the convex sequence 1, 0, 1, 4 has none
+RESULT: PASS

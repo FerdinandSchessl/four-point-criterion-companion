@@ -1,0 +1,9 @@
+CHECK PASS checksum of the workbook as listed
+CHECK PASS table_evaluation_1.csv has the listed checksum
+CHECK PASS table_evaluation_2.csv has the listed checksum
+CHECK PASS table_evaluation_3.csv has the listed checksum
+CHECK PASS table_evaluation_4.csv has the listed checksum
+CHECK PASS every record sheet of the workbook is either evaluated or listed as not evaluated
+CHECK PASS every record that is not evaluated is listed with one of the three reasons
+CHECK PASS 131 numbers written, every name once
+RESULT: PASS

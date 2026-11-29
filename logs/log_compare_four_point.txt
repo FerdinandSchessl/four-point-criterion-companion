@@ -1,0 +1,8 @@
+PASS  positive control: the values 0, 1, 1, 2 have a valley with value 1/4 = distance
+PASS  negative control: the values of an S-shaped curve have no valley
+PASS  demonstrated failure: a one-switch sequence with a forced concave triple (2,3,4) and a forced convex (1,5,6)
+PASS  (1) all 43520 integer instances: distance (linear program) = largest valley value  []
+PASS  (1) 1500 random instances (5 to 13 points): distance = largest valley value  largest deviation 3.77e-15
+PASS  (2) random tubes: no function passes exactly when a valley is present (1839 with a function, 4127 without)  deviations 0
+PASS  (3) 137623 ordered pairs of forced triples: each contains a forced valley among its points  deviations 0
+RESULT: PASS

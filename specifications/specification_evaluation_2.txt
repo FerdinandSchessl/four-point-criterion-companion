@@ -1,0 +1,87 @@
+SPECIFICATION OF EVALUATION 2: CERTIFICATE FROM THE ORDER OF THE SAMPLES ALONE
+English rendering of the rules that were written down before the evaluation was run
+
+Article: A four-point criterion for convex-concave curves through data with error bounds
+
+The specification was written in German before the run. Its file has the SHA-256 checksum
+ccc4dc172c1f4c68de70ca5fea699acde7c5c1c789cb467024cbe13ef81b35e0.
+This checksum is the first entry of a checksum list, which also names the programs and the input files as they
+were before the run. The list has the SHA-256 checksum
+f059be5dfe79bd2f173f1dd062a0baa515c6b0a6cbdbcabf6658a8e359df3c2a.
+It was sealed at 2026-11-16T04:46:36Z (clock of the computer) and time-stamped by an external service; the proof of the
+time stamp is the file timestamp_evaluation_2.ots in this folder. The specification and the checksum list are
+available from the author on request. What follows renders the rules of the specification: status, question,
+quantities, records, verdicts, controls, validity gates, the expectations written down beforehand, and limits.
+Names of arms (Z1, R1, ...) and of verdicts are those used in the result tables.
+
+1. Status
+
+The first evaluation converted the displacement uncertainty of 0.02 mm into a force bound through the secant of the
+window. The secant is not a bound on the local slope; at the steep falls of the force, where the certificates of the
+first evaluation lie, it does not cover the displacement uncertainty. The first evaluation is kept unchanged and holds
+under the assumption that the displacement values are accurate up to this conversion.
+
+This second evaluation is a secondary analysis AFTER contact with results. Known are all results of the first
+evaluation (56 of 230 records excluded) and its descriptive follow-up (all 56 certificates lie at a fall of the force
+before the maximum force). The quantity fixed here (Section 3) had not been computed on any record before the seal. Run
+before the seal: the control computation on artificial records, a dry run with artificial values at the sample points,
+and a trial of the verification part on one artificial record.
+Expectation written down beforehand (without influence on the verdicts): most of the 56 records are excluded here as
+well, because the falls of the force are larger than the force bounds.
+
+2. Question
+
+Does a tensile record exclude the class "first convex, then concave" already when only the order of the samples and
+the force values with their force bounds are used?
+
+3. Quantity and verdict
+
+Values s_1, ..., s_n in the order of measurement, bounds rho_i > 0. A quadruple i < j < k < l has the factor
+min((s_j - s_i)/(rho_i + rho_j), (s_j - s_k)/(rho_j + rho_k), (s_l - s_k)/(rho_k + rho_l)). If it exceeds 1, every
+curve through the bounds rises from i to j, falls from j to k and rises from k to l; for every position of the four
+samples with this order this is a forced valley, and the class is excluded. kappa_R is the largest factor over all
+quadruples.
+- Verdict EXCLUDED: kappa_R > 1 and the three inequalities of the reported quadruple hold in exact rational arithmetic
+  with the recorded decimal values (the numbers that enter are described in Section 3.4 of the article).
+- Verdict NO EXCLUSION FROM THE ORDER otherwise. This verdict does not say that a curve of the class passes through
+  the bounds; the certificate is sufficient only.
+Assumption, to be named in the article: the true displacement increases along the samples used.
+
+4. Records and bounds
+
+The 230 records of the first evaluation, loaded in the same way. Samples: the samples of the window (monotone
+displacement axis, from 2 percent of the maximum force to the maximum force, at least 100 samples) in their order; the
+displacement values themselves do not enter the computation. Force bound of a value:
+rho_i = 0.01 max(|F_i|, 0.2 F_max) + half the last decimal place. The displacement term of the first evaluation is
+dropped, because the quantity uses no displacement values.
+- Arm R1 (decisive): hold not removed.
+- Arm R1h (comparison): hold removed by rule H. Expected beforehand: the same result as R1, because the rule does not
+  change the order of the remaining samples.
+- Arm R1+ (positive control): downward jump of ten times the largest bound from the middle of the window on.
+Nothing is computed for the sorption records: for equal bounds kappa_R is at most kappa* (every certificate from the
+order is a four-point valley), and kappa* is at most 0.503 there.
+
+5. Verifications for the first evaluation (no new quantity)
+
+For the three tensile arms of the first evaluation and every record: (a) the factor is recomputed and compared with the
+stored table; (b) an upper bound is determined (a curve of the class at the factor raised by one millionth, checked at
+all samples); (c) every four-point certificate of the excluded records is checked in exact rational arithmetic, with
+the bounds as computed in the first evaluation (the slope as a decimal number). Reported: the largest deviation, the
+largest gap, the number of confirmed certificates, the smallest distance of a factor from 1 and the largest number of
+steps of the ascent.
+
+6. Gates (each must pass, otherwise the run is INVALID)
+
+G0 The checksums of the inputs agree and the seal of the first evaluation is unchanged. G1 The counts of the test with
+six samples are reproduced (191 / 39 / 0 and 200 / 30 / 0). G2 No computational exception; every exclusion from the
+order carries an exactly confirmed certificate. G3 Every applicable planted jump is excluded, with a factor of at least
+that of the intended quadruple. G4 The factors of the first evaluation are reproduced (relative deviation below
+10^-9). G5 All exclusion certificates of the first evaluation hold in exact rational arithmetic.
+
+7. Report and limits
+
+Reported: the counts of the arms R1 and R1h; smallest, middle and largest value of kappa_R; the number of records with
+kappa_R between 0.9 and 1.1; the overlap with the exclusions of the first evaluation; and the verifications of Section
+5. Not claimed: that an exclusion says anything about the cause of the falls of the force; that the force bound is more
+than a chosen budget oriented at the accuracy class; that records without a certificate belong to the class. Every
+change after the seal is a dated revision; logs are not overwritten.

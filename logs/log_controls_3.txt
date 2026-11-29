@@ -1,0 +1,6 @@
+PASS  P  tube that admits a function, all samples: polygon verified exactly  vertices 55
+PASS  P  tube that admits a function, subset with exchange (built at 0.9*rho, verified at rho): polygon verified  subset 332, rounds 3
+PASS  N  values 0, 1, 0, 1 with bound 1/5: no polygon for any switch position and any of the 61 values
+PASS  N  long record with a built-in valley (kappa* > 1): no polygon for 60 switch positions with three values each  kappa* = 21.57
+PASS  S  upper bound at the first sample narrowed by 1e-12: exact verification fails (a tolerance of 1e-9 would pass)  violated samples 1
+RESULT: PASS

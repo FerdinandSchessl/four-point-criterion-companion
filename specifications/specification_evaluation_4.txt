@@ -1,0 +1,153 @@
+SPECIFICATION OF EVALUATION 4: ALL SAMPLES, SEPARATED SAMPLES, SORPTION WINDOWS AND HALF THE BOUND
+English rendering of the rules that were written down before the evaluation was run
+
+Article: A four-point criterion for convex-concave curves through data with error bounds
+
+The specification was written in German before the run. Its file has the SHA-256 checksum
+958a2da30cbafefcc17dc67d4662a7ac1d71df2fb6dd1842c81b1b13cc8348cc.
+This checksum is the first entry of a checksum list, which also names the programs and the input files as they
+were before the run. The list has the SHA-256 checksum
+dc340eb9dc57be9d2da83c7feb0fc1303533ee7029e7496074f473120c708c03.
+It was sealed at 2026-11-17T15:39:47Z (clock of the computer) and time-stamped by an external service; the proof of the
+time stamp is the file timestamp_evaluation_4.ots in this folder. The specification and the checksum list are
+available from the author on request. What follows renders the rules of the specification: status, question,
+quantities, records, verdicts, controls, validity gates, the expectations written down beforehand, and limits.
+Names of arms (Z1, R1, ...) and of verdicts are those used in the result tables.
+
+1. Status
+
+The evaluation answers questions about the data part that can only be answered by computation on the records:
+(a) In the test from the order, the samples of the tensile records are selected by recorded displacement; this can
+discard samples, and the order of closely neighbouring samples is not secured by the displacement values alone.
+(b) The hold at 8 kN enters the main count. (c) For the sorption records the full range of the stability measurement
+is used as half-width of the tube; because of the invariance under a shift, half of the range would suffice.
+(d) Durations of the windows, the position of the switch point and the relation of the counts 95 and 56 are missing.
+(e) Two floating-point irregularities are unexplained.
+
+This is a secondary analysis AFTER contact with results. Known are all results of the three sealed evaluations
+(four-point criterion with displacement term: 56 of 230; order: 95 of 230, with the hold removed 94; pair of triples
+under the force budget: 0 of 230; sorption: 0 of 77, largest factor 0.5029; exact witnesses for all non-exclusions).
+From these tables it follows by mere conversion, and was known before the seal: with half the bound the largest
+sorption factor would be about 1.0055 (record LabS_95_1), the second largest about 0.88. It was also known that the
+fall of the force of the record shown in the second figure lies at nearly equal recorded displacement.
+
+The new quantities fixed here (Section 3) had not been computed on any record before the seal. Run before the seal:
+the control computation on artificial records and a dry run of the whole chain with artificial curves at the sample
+points. The dry run showed properties of the sampling grid that are not results of the new quantities but were known
+before the seal: a window contains 517 to 4750 samples per tensile record; the selection by displacement discards 3 to
+117 of them without removal of the hold (median 27), and only 1 to 4 with the hold removed (median 1); the 77 sorption
+windows last 133 to 240 hours (median 168), with sampling steps of 0.03 to 1.01 minutes.
+
+Expectations written down before the run (without influence on the verdicts):
+- All samples, hold removed: the same 94 records as in the second evaluation or a few more, because only 1 to 4
+  samples per record are added.
+- All samples, hold not removed: clearly more than 95, because the force yields in the hold at standing displacement
+  and rises again afterwards; this count is a diagnosis, not a result about the class.
+- Separated samples: a part of the 94, by estimate more than half (the distance condition costs the rise of the curve
+  over 0.04 mm).
+- Half the sorption bound: exactly one record excluded (LabS_95_1), provided its certificate holds exactly.
+- Concave class: feasible under the fixed bound for the majority of the 77 records.
+
+2. Questions
+
+- F1: Does the selection of the samples by recorded displacement change the verdict of the test from the order?
+- F2: How many exclusions carry a certificate whose order is already secured by the stated displacement uncertainty?
+- F3: How many of the 56 exclusions under the budget with displacement term follow already from the order under the
+  same budget? What does the pair of triples give under the force budget when the hold is removed?
+- F4: Sorption: how long are the windows? Does a curve that is concave everywhere already pass through the tube? What
+  does half the bound give?
+- F5: What causes the floating-point irregularities of the arm with the hold kept, and which upper bound is exactly
+  verified for these records?
+
+3. Quantities and verdicts
+
+Force bound of a value as in the second evaluation: rho_i = 0.01 max(|F_i|, 0.2 F_max) + half the last decimal place,
+with F_max the maximum force of the window of the selected samples.
+
+Part A, all samples (arms U1h, U1). Beginning and end of the window are those of the second evaluation (first and last
+selected sample of the window). Samples are ALL samples in between in the order of recording, without selection by
+displacement. Quantity: the factor from the order of the second evaluation on this list. Verdict EXCLUDED if the factor
+exceeds 1 and the three inequalities of the reported quadruple hold in exact rational arithmetic; otherwise NO
+EXCLUSION (a factor above 1 without exact certificate is counted separately).
+- U1h (decisive for F1): hold removed by rule H.
+- U1 (diagnosis): hold not removed. In the hold the machine displacement stands still (rule H delimits it as the
+  longest section with a displacement range of at most 0.0002 mm); the assumption of the test that the true
+  displacement increases along the samples does not hold there. Exclusions that occur in U1 only are not reported as a
+  result about the class.
+
+Part B, separated samples (arms T1h, T1). List of samples of the second evaluation (selected samples). Admitted are
+only quadruples i < j < k < l whose RECORDED displacements differ by more than 0.04 mm from sample to sample
+(w_j - w_i, w_k - w_j, w_l - w_k each above 0.04 mm; in arm T1h the recorded, not the shifted displacements). 0.04 mm
+is twice the displacement uncertainty of 0.02 mm that the documentation of the data set states for the displacement
+transducers and that is applied here, as in the earlier evaluations, to the machine displacement. If every recorded
+displacement deviates from the true one by at most 0.02 mm, such four samples have the true order i, j, k, l, without
+any assumption on the course in time. Quantity: the largest factor over the admitted quadruples. Verdict EXCLUDED if it
+exceeds 1 and the three force inequalities and the three displacement distances hold exactly (strictly).
+- T1h (decisive for F2): hold removed by rule H. T1: hold not removed.
+
+Part C, budget with displacement term (arms E1, E1v). Lists of samples and bounds of the arms Z1 and Z1v of the first
+evaluation (rho_i plus 0.02 mm times the secant slope of the window). Quantity: the factor from the order under these
+bounds; verdict as in Part A. Reported: how many of the 56 exclusions of the first evaluation follow already in this
+way.
+Arm S6Fh: pair of triples of the earlier examination (rule as in the third evaluation) under the force budget alone on
+the list of samples with the hold removed and shifted displacements.
+
+Part D, description (no verdicts). For every record the number of all samples of the window and of the selected
+samples. For the certificates of the second evaluation (arm R1, one quadruple per excluded record): the three recorded
+displacement distances; counted is in how many the middle distance and in how many all three distances exceed 0.04 mm.
+
+Part E, sorption (the 77 records of the first evaluation, windows and time stamps as there).
+- Duration of the window in hours and median sampling step per record.
+- Switch point of the exact witnesses of the third evaluation: at the first sample (the witness is then concave on the
+  whole window) or in the interior.
+- Concave class: a concave function passes through the tube exactly when the smallest concave majorant of the lower
+  bounds does not exceed the upper bound at any sample. Checked in exact rational arithmetic at all samples, under the
+  fixed bound (0.1384 mg plus half the last place) and under half the bound. A "no" is certified by a triple whose
+  chord of the lower bounds lies strictly above the upper bound.
+- Half the bound (sensitivity computation, arm Z2h): 0.0692 mg plus half the last place. Verdict for a record:
+  NOT EXCLUDED if a function of the class lies exactly in the tube (the concave majorant, or a one-switch witness as in
+  the third evaluation with construction factors 0.9, 0.97, 0.995); EXCLUDED if the quadruple of the first evaluation
+  is exactly a forced valley under half the bound; otherwise OPEN.
+  Half the bound does not replace the fixed one. Both derive from measurements over 48 hours, and the windows are
+  longer; neither is a verified bound.
+
+Part F, numerical follow-up (arm F:Z1v). For the records of arm Z1v for which the first or the second evaluation did
+not confirm a floating-point witness: the smallest step of the recorded displacement in the window; the smallest
+relative enlargement from the ladder 10^-6, 10^-5, 10^-4, 10^-3, 10^-2, 10^-1 at which a one-switch sequence is found
+in floating point, and the smallest step of the same ladder at which a witness is confirmed exactly (this is then a
+verified upper bound for the critical factor of the record).
+
+4. Records
+
+The 230 tensile records and the sorption files, loaded in the same way as in evaluations 1 to 3. Rule H: the search
+section runs from the first sample with at least 7.9 kN to the sample before the first later sample above 8.5 kN; the
+hold is, within it, the connected section of longest duration with at least two samples whose machine displacement
+varies by at most 0.0002 mm (the earlier one in case of a tie); removed are the samples after the beginning of the
+hold up to the sample before the first sample after its end at which the force again reaches at least the force at
+the beginning; the later displacements are shifted by the displacement accumulated in between. For the displacement
+distances in arm T1h the unshifted displacements are used.
+
+5. Gates (each must pass, otherwise the run is INVALID)
+
+P0 The checksums of the inputs agree, the seals of evaluations 1 to 3 are unchanged. P1 The counts of the test with
+six samples are reproduced (191 / 39 / 0 and 200 / 30 / 0). P2a The windows agree with those of the earlier
+evaluations, the indices point to the window values, the force values of the versions with and without shift of the
+displacement are equal. P2b The factors and verdicts of the second evaluation (order) and the factors of the third
+evaluation (pair of triples) are reproduced (deviation below 10^-9). P3 The factor on all samples is, for every
+record, at least the factor on the selected samples. P4 The factor with separated samples is, for every record, at
+most the factor from the order. P5 The factor from the order under the budget with displacement term is, for every
+record, at most the four-point factor of the first evaluation. P6 No computational exception. P7 Every applicable
+planted jump (ten times the largest bound from the middle of the window on, arms U1h+ and T1h+) is excluded, with a
+factor of at least that of the intended quadruple. P8 The sorption windows have the numbers of samples of the first
+evaluation; every "no" to the concave class carries an exactly checked triple.
+
+6. Report and limits
+
+Reported: the counts of all arms with smallest, middle and largest value of the factors; the overlaps with the
+exclusions of evaluations 1 and 2; the descriptions of Part D; the sorption data of Part E; the numerical follow-up of
+Part F; in addition every deviation from the expectations of Section 1. Not claimed: that an exclusion says
+anything about the cause of the falls of the force; that the force bound or the displacement uncertainty are more than
+chosen budgets (the documentation states 0.02 mm for the transducers, not for the machine displacement); that records
+without a certificate belong to the class; that half the sorption bound is the right one. The main counts of
+evaluations 1 to 3 stay as they were fixed and reported; this evaluation supplements them. Every change after the seal
+is a dated revision; logs are not overwritten.
